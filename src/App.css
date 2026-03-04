@@ -1,0 +1,8 @@
+@import url("@cometchat/chat-uikit-react/css-variables.css");
+
+#root {
+  text-align: center;
+  width: 100vw;
+  height: 100vh;
+  background-color: #282c34;
+}
